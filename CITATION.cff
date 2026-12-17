@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this tool, please cite it as below."
+title: "Survey Data Quality Audit"
+version: 1.0.0
+date-released: 2026-12-17
+authors:
+  - family-names: "Echube Bestue"
+    given-names: "Javier"
+    affiliation: "Universitat de València"
+url: "https://javierechube14.github.io/survey-data-quality-audit/"
+license: MIT
